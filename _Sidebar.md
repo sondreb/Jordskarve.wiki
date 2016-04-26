@@ -1,0 +1,11 @@
+- [[Home]]
+- [[Design]]
+- [[Energy]]
+    - [[Solar (solarpanel)]]
+    - [[Solar (suncatcher)]]
+    - [[Solar (water)]]
+    - [[Wind]]
+    - [[Storage]]
+- [[Food]]
+- [[Videos]]
+
