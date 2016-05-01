@@ -16,3 +16,8 @@ Due to cold winters in the nordics it might be required to have 3 layer windows 
 There will be an naturnal outside pool which might be semi-heated during winter with excess heat produced by the earthship.
 
 If possible we might construct an pool inside the greenhouse. This could be heated by the solarcatchers and it should radiate heat during evening and nights to keep temperatures even throughout the night. Need calculations on size and effect.
+
+## Siding
+The siding, or outside walls, will be built with shou sugi ban burnt timber.
+
+![shou sugi ban](http://www.remodelista.com/wp-content/uploads/2015/03/fields/Delta-Millworks-shou-sugi-ban-samples-Remodelista-733x491.jpg)
